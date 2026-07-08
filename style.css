@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+#cabecalho{
+    background-color: #48A8D0;
+    width: 100%;
+    height: 100px;
+    display: grid;
+    grid-template-columns:repeat(3, 1fr);
+    grid-auto-rows: 10vh;
+    
+}
+#ricks{
+    width: 27%;
+    height:85%;
+    text-align: center;
+    object-fit: cover;
+    justify-self: center;
+    padding-top: 10px;
+    
+}
+
+#menu { display: flex;
+justify-content: space-around;
+align-items: center;
+padding-top: 60px;
+color: white;
+}
+
+#homiskate{
+   width: 50%;
+}
+#img2{
+    width: 50%;
+    position: absolute;
+}
+#sec1{
+    position: relative;
+justify-content: center;
+background-color: #4F728C;
+display: grid;
+grid-template-columns:  400px 400px 400px 200px;
+
+}
+#sec2{
+    background-color: black;
+    width: 100%;
+    height: 270px;
+}
+#text1{
+    color: #3FC7E5;
+    font-family: "Rubik Wet Paint", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  position: absolute;
+  left: 400px;
+  padding-top: 80px;
+}
+#redes{
+    display: grid;
+    grid-template-columns: 50px 50px 50px 50px;
+    position: relative;
+    top: 50%;
+    left: 20%;
+}
+#pesquisa{
+    border-radius: 300px;
+    width: 400px;
+    height: 30px;
+    border: 0;
+}
+#caixade{
+   position: absolute;
+   left: 1270px;
+   top: 66px;
+}
+#search{
+    height: 24px;
+    position: relative;
+    bottom: 28px;
+    left: 1280px;
+}
+#P{
+    position: relative;
+    top: 72px;
+    left: 44px;
+
+}
+#text2{
+    color: #3FC7E5;
+    font-family: "Rubik Wet Paint", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  position: absolute;
+  left: 900px;
+  bottom: 125px;
+  
+}
+#Quems{
+color: white;
+left: 950px;
+position: relative;
+bottom: 55px;
+}
+#nexos{
+    position: relative;
+    bottom: 30px;
+    left: 1120px;
+}
+#nexos2{
+position: relative;
+bottom: 30px;
+left: 530px;
+}
+#nexos3{
+position: relative;
+bottom: 127px;
+left: 1844px;
+}
